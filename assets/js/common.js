@@ -19,6 +19,11 @@ document.addEventListener("DOMContentLoaded", function () {
       video.controls = true;
       video.pause();
     });
+    // blog-list thumbnails just hold their poster frame
+    document.querySelectorAll(".post-thumb video[autoplay]").forEach(function (video) {
+      video.removeAttribute("autoplay");
+      video.pause();
+    });
   }
 
   // Toggle functionality for abstract / award / bibtex buttons on publication entries

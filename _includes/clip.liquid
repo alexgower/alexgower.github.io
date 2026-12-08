@@ -1,25 +1,33 @@
 {% comment %}
-  A short animation clip: silent, autoplaying, looping. credit/credit_url are
-  optional; omit them for your own animations.
+  A short animation clip, silent. By default it autoplays on a loop; pass
+  play="click" for longer explainers, which then show a poster frame and
+  controls and only play when clicked. credit/credit_url are optional; omit
+  them for your own animations.
 
   Usage:
     {% include clip.liquid
-       path="assets/video/feedforward.mp4"
-       alt="Activations propagating forward through the layers of a network"
-       caption="The usual picture: activations pushed forward, layer by layer."
-       credit="3b1b"
-       credit_url="https://www.youtube.com/watch?v=aircAruvnKk" %}
+       path="assets/video/gradep_spring.mp4"
+       poster="assets/video/posters/gradep_spring.jpg"
+       play="click"
+       alt="What the animation shows, for screen readers"
+       caption="Visible caption under the clip." %}
 {% endcomment %}
 
 <figure class="clip">
   <div class="clip-media">
     <video
       src="{{ include.path | relative_url | bust_file_cache }}"
-      autoplay
-      loop
+      {% if include.poster %}poster="{{ include.poster | relative_url | bust_file_cache }}"{% endif %}
+      {% if include.play == "click" %}
+        controls
+        preload="none"
+      {% else %}
+        autoplay
+        loop
+        preload="metadata"
+      {% endif %}
       muted
       playsinline
-      preload="metadata"
       aria-label="{{ include.alt }}"
     ></video>
     {% if include.credit %}

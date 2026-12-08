@@ -123,9 +123,8 @@ pagination:
     <li>
 
 {% if post.thumbnail %}
-
-<div class="row">
-          <div class="col-sm-9">
+<div class="post-row">
+<div class="post-row-text">
 {% endif %}
         <h3>
         {% if post.redirect == blank %}
@@ -175,12 +174,14 @@ pagination:
     </p>
 
 {% if post.thumbnail %}
-
 </div>
-
-  <div class="col-sm-3">
-    <img class="card-img" src="{{ post.thumbnail | relative_url }}" style="object-fit: cover; height: 90%" alt="image">
-  </div>
+<a class="post-thumb" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+  {% if post.thumbnail_video %}
+    <video src="{{ post.thumbnail_video | relative_url | bust_file_cache }}" poster="{{ post.thumbnail | relative_url | bust_file_cache }}" autoplay loop muted playsinline preload="metadata"></video>
+  {% else %}
+    <img src="{{ post.thumbnail | relative_url | bust_file_cache }}" alt="" loading="lazy">
+  {% endif %}
+</a>
 </div>
 {% endif %}
     </li>

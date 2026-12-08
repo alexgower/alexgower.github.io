@@ -53,7 +53,7 @@ bing_site_verification:
 # -----------------------------------------------------------------------------
 
 blog_name: Blog
-blog_description: Notes on backprop-free, bio-inspired learning and neuromorphic computing
+blog_description: Notes on brain-inspired learning and neuromorphic hardware
 permalink: /blog/:year/:title/
 lsi: false
 

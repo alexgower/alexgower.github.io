@@ -13,9 +13,12 @@ nav_order: 4
 
 <div class="cv-embed">
   <object data="{{ '/assets/pdf/cv.pdf' | relative_url }}" type="application/pdf" width="100%" height="100%" aria-label="CV PDF">
-    <p>Your browser cannot display the embedded PDF — you can <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">download it directly</a>, or read the summary below.</p>
+    <p>Your browser cannot display the embedded PDF — you can <a href="{{ '/assets/pdf/cv.pdf' | relative_url }}">download it directly</a>, or open the text version below.</p>
   </object>
 </div>
+
+<details class="longer cv-text" markdown="1">
+<summary>Text version of my CV</summary>
 
 ### Education
 
@@ -44,7 +47,7 @@ nav_order: 4
     <span class="cv-entry-title">PhD Researcher — Nokia Bell Labs &amp; University of Cambridge</span>
     <span class="cv-entry-date">2022 – present</span>
   </div>
-  <p>Proved that a predictive-coding network with one added linear energy term carries the gradient of an Energy Matching potential, and trained it entirely by Equilibrium Propagation to 3.64 FID on CIFAR-10 (3.54 for backprop), the first backprop-free generative model at this quality (<strong>PotentialEP</strong>). Introduced <strong>GradEP</strong>, extending EP from shaping energy minima to training energy gradients, and built <strong>FlowEqProp</strong>, the first EP-trained flow-matching generative model (Best Paper, ICONS '26). Developed EP training for <strong>Oscillator Ising Machines</strong> matching backprop on MNIST under realistic hardware constraints; a hardware implementation is under way with Nokia and TU Eindhoven. Uncovered a saddles-to-minima topological crossover governing glassy dynamics on rugged energy landscapes (submitted to <em>Nature Communications</em>).</p>
+  <p>Proved that a predictive-coding network with one added linear energy term carries the gradient of an Energy Matching potential, and trained it entirely by Equilibrium Propagation to 3.33 FID on CIFAR-10, on par with backprop (3.54), the first backprop-free generative model at this quality (<strong>PotentialEP</strong>). Introduced <strong>GradEP</strong>, extending EP from shaping energy minima to training energy gradients, and built <strong>FlowEqProp</strong>, the first EP-trained flow-matching generative model (Best Paper, ICONS '26). Developed EP training for <strong>Oscillator Ising Machines</strong> matching backprop on MNIST under realistic hardware constraints; a hardware implementation is under way with Nokia and TU Eindhoven. Uncovered a saddles-to-minima topological crossover governing glassy dynamics on rugged energy landscapes (submitted to <em>Nature Communications</em>).</p>
 </div>
 
 <div class="cv-entry">
@@ -89,6 +92,46 @@ nav_order: 4
 
 <div class="cv-entry">
   <p>Reviewer, NeurIPS Workshop on Machine Learning and the Physical Sciences (ML4PS), 2025–2026.</p>
+  <p>Organiser, Advanced Working Group on Slow Relaxation and Glassiness, University of Cambridge, 2023.</p>
+</div>
+
+### Technical skills
+
+<div class="cv-entry">
+  <p><strong>Languages:</strong> Python, Julia, MATLAB, C++, Java, R, FORTRAN. </p>
+  <p><strong>ML:</strong> PyTorch, JAX, NumPy, Hugging Face, XGBoost, LightGBM, InterpretML.</p>
+  <p><strong>Infrastructure:</strong> SLURM/HPC, AWS, Git, Bash.</p>
+</div>
+
+</details>
+
+### Selected talks &amp; presentations
+
+<div class="cv-entry">
+<ul class="cv-list">
+  <li><span><strong>International Conference on Neuromorphic Systems (ICONS '26)</strong> — opening contributed talk, Best Paper Award</span><span class="cv-entry-date">Jul 2026</span></li>
+  <li><span><strong>NeurIPS 2025</strong>, Machine Learning and the Physical Sciences workshop — presentation</span><span class="cv-entry-date">Dec 2025</span></li>
+  <li><span><strong>International Conference on Neuromorphic Systems (ICONS '25)</strong> — contributed talk</span><span class="cv-entry-date">Jul 2025</span></li>
+  <li><span><strong>American Physical Society March Meeting</strong> — contributed talk</span><span class="cv-entry-date">Mar 2025</span></li>
+  <li><span><strong>International Workshop on Ising Machines 2024</strong> (IEEE NTC &amp; TC-16) — oral presentation</span><span class="cv-entry-date">Apr 2024</span></li>
+</ul>
+
+<details class="longer cv-more">
+<summary>All talks &amp; presentations</summary>
+<ul class="cv-list">
+  <li><span>International Conference on Neuromorphic Systems (ICONS '26) — opening contributed talk, Best Paper Award</span><span class="cv-entry-date">Jul 2026</span></li>
+  <li><span>NeurIPS 2025, Machine Learning and the Physical Sciences workshop — presentation</span><span class="cv-entry-date">Dec 2025</span></li>
+  <li><span>International Conference on Neuromorphic Systems (ICONS '25) — contributed talk</span><span class="cv-entry-date">Jul 2025</span></li>
+  <li><span>International Workshop on Ising Machines 2025 (IEEE NTC &amp; TC-16) — poster</span><span class="cv-entry-date">May 2025</span></li>
+  <li><span>American Physical Society March Meeting — contributed talk</span><span class="cv-entry-date">Mar 2025</span></li>
+  <li><span>International Workshop on Ising Machines 2024 (IEEE NTC &amp; TC-16) — oral presentation</span><span class="cv-entry-date">Apr 2024</span></li>
+  <li><span>Jesus College MCR Graduate Conference, Cambridge — poster, Best Poster Prize</span><span class="cv-entry-date">Mar 2024</span></li>
+  <li><span>Current Research in Magnetism 2023: Magnetic Neuromorphic Computing (IOP) — poster</span><span class="cv-entry-date">Sep 2023</span></li>
+  <li><span>European Tensor Network Summer School (IQTN) — poster</span><span class="cv-entry-date">Sep 2023</span></li>
+  <li><span>EPSRC Vacation Internship Conference — poster</span><span class="cv-entry-date">Nov 2021</span></li>
+  <li><span>Imperial College London Vacation Internship Conference — oral presentation</span><span class="cv-entry-date">Sep 2020</span></li>
+</ul>
+</details>
 </div>
 
 ### Awards
@@ -99,17 +142,10 @@ nav_order: 4
   <li><strong>Selected participant</strong>, ELLIS Cambridge Summer School on Probabilistic Machine Learning, 2026</li>
   <li><strong>G-Research Grant</strong> (£2,000), 2025</li>
   <li><strong>ICONS Student Travel Award</strong> ($1,000), 2025</li>
+  <li><strong>Best Poster Prize</strong>, Jesus College MCR Graduate Conference, Cambridge, 2024</li>
   <li><strong>EPSRC CASE PhD Studentship</strong> with Nokia UK, 2022</li>
   <li><strong>Winton Capital Prize</strong>, 1st of ~200 in Oxford Physics second-year examinations, 2020</li>
 </ul>
-</div>
-
-### Technical skills
-
-<div class="cv-entry">
-  <p><strong>Languages:</strong> Python, Julia, MATLAB, C++, Java, R, FORTRAN. </p>
-  <p><strong>ML:</strong> PyTorch, JAX, NumPy, Hugging Face, XGBoost, LightGBM, InterpretML.</p>
-  <p><strong>Infrastructure:</strong> SLURM/HPC, AWS, Git, Bash.</p>
 </div>
 
 <p class="cv-footnote">Full publication list on the <a href="{{ '/publications/' | relative_url }}">publications page</a>.</p>
